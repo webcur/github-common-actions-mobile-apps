@@ -59,6 +59,7 @@ jobs:
           llm_model: gemini-2.5-flash
           parallel: ${{ inputs.parallel-processing }}
           batch_size: 80
+          source_lang_code: en
 
       - name: Upload ARB files
         uses: actions/upload-artifact@v4
