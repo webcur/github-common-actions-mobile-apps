@@ -20,6 +20,9 @@ on:
       GEMINI_API_KEY:
         required: true
         description: GEMINI API Key for translation action
+      SKEVEY_API_KEY:
+        required: true
+        description: SKEVEY API Key for translation action caching
 
 jobs:
   generate-l10n:
