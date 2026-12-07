@@ -51,7 +51,7 @@ jobs:
 
       - name: Generate ARB files
         if: steps.l10n-cache.outputs.cache-hit != 'true'
-        uses: francis94c/flutter-localization-action@v5
+        uses: francis94c/flutter-localization-action@v6
         with:
           skevey_api_url: ${{ vars.SKEVEY_API_URL }}
           skevey_project_id: ${{ vars.SKEVEY_PROJECT_ID }}
