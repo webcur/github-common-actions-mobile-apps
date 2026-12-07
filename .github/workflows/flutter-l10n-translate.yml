@@ -6,6 +6,10 @@ on:
       l10n_source_file:
         required: true
         type: string
+      l10n_source_lang_code:
+        required: false
+        default: en
+        type: string
       l10n_target_files:
         required: true
         type: string
@@ -59,7 +63,7 @@ jobs:
           llm_model: gemini-2.5-flash
           parallel: ${{ inputs.parallel-processing }}
           batch_size: 80
-          source_lang_code: en
+          source_lang_code: ${{ inputs.l10n_source_lang_code }}
 
       - name: Upload ARB files
         uses: actions/upload-artifact@v4
