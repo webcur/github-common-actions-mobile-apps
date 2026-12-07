@@ -25,7 +25,7 @@ on:
         required: true
         description: GEMINI API Key for translation action
       SKEVEY_API_KEY:
-        required: true
+        required: false
         description: SKEVEY API Key for translation action caching
 
 jobs:
